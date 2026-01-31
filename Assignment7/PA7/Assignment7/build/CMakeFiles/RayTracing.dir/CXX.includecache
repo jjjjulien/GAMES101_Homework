@@ -74,7 +74,15 @@ Intersection.hpp
 Vector.hpp
 /home/julien/GAMES101_Homework/Assignment7/PA7/Assignment7/Vector.hpp
 
-/home/julien/GAMES101_Homework/Assignment7/PA7/Assignment7/Scene.cpp
+/home/julien/GAMES101_Homework/Assignment7/PA7/Assignment7/Renderer.cpp
+fstream
+-
+Scene.hpp
+/home/julien/GAMES101_Homework/Assignment7/PA7/Assignment7/Scene.hpp
+Renderer.hpp
+/home/julien/GAMES101_Homework/Assignment7/PA7/Assignment7/Renderer.hpp
+
+/home/julien/GAMES101_Homework/Assignment7/PA7/Assignment7/Renderer.hpp
 Scene.hpp
 /home/julien/GAMES101_Homework/Assignment7/PA7/Assignment7/Scene.hpp
 
