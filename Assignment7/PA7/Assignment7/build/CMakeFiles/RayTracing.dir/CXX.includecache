@@ -81,6 +81,16 @@ Scene.hpp
 /home/julien/GAMES101_Homework/Assignment7/PA7/Assignment7/Scene.hpp
 Renderer.hpp
 /home/julien/GAMES101_Homework/Assignment7/PA7/Assignment7/Renderer.hpp
+thread
+-
+mutex
+-
+vector
+-
+cmath
+-
+cstdio
+-
 
 /home/julien/GAMES101_Homework/Assignment7/PA7/Assignment7/Renderer.hpp
 Scene.hpp

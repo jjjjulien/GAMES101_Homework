@@ -459,3 +459,35 @@ Parsed CXX implicit link information from above output:
   implicit fwks: []
 
 
+Determining if the include file pthread.h exists passed with the following output:
+Change Dir: /home/julien/GAMES101_Homework/Assignment7/PA7/Assignment7/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_7c44f/fast && make[1]: Entering directory '/home/julien/GAMES101_Homework/Assignment7/PA7/Assignment7/build/CMakeFiles/CMakeTmp'
+/usr/bin/make -f CMakeFiles/cmTC_7c44f.dir/build.make CMakeFiles/cmTC_7c44f.dir/build
+make[2]: Entering directory '/home/julien/GAMES101_Homework/Assignment7/PA7/Assignment7/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_7c44f.dir/CheckIncludeFile.c.o
+/usr/bin/cc    -o CMakeFiles/cmTC_7c44f.dir/CheckIncludeFile.c.o   -c /home/julien/GAMES101_Homework/Assignment7/PA7/Assignment7/build/CMakeFiles/CMakeTmp/CheckIncludeFile.c
+Linking C executable cmTC_7c44f
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7c44f.dir/link.txt --verbose=1
+/usr/bin/cc      CMakeFiles/cmTC_7c44f.dir/CheckIncludeFile.c.o  -o cmTC_7c44f 
+make[2]: Leaving directory '/home/julien/GAMES101_Homework/Assignment7/PA7/Assignment7/build/CMakeFiles/CMakeTmp'
+make[1]: Leaving directory '/home/julien/GAMES101_Homework/Assignment7/PA7/Assignment7/build/CMakeFiles/CMakeTmp'
+
+
+
+Determining if the function pthread_create exists in the pthread passed with the following output:
+Change Dir: /home/julien/GAMES101_Homework/Assignment7/PA7/Assignment7/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_48885/fast && make[1]: Entering directory '/home/julien/GAMES101_Homework/Assignment7/PA7/Assignment7/build/CMakeFiles/CMakeTmp'
+/usr/bin/make -f CMakeFiles/cmTC_48885.dir/build.make CMakeFiles/cmTC_48885.dir/build
+make[2]: Entering directory '/home/julien/GAMES101_Homework/Assignment7/PA7/Assignment7/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_48885.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_48885.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_48885
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_48885.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    CMakeFiles/cmTC_48885.dir/CheckFunctionExists.c.o  -o cmTC_48885  -lpthread 
+make[2]: Leaving directory '/home/julien/GAMES101_Homework/Assignment7/PA7/Assignment7/build/CMakeFiles/CMakeTmp'
+make[1]: Leaving directory '/home/julien/GAMES101_Homework/Assignment7/PA7/Assignment7/build/CMakeFiles/CMakeTmp'
+
+
+
