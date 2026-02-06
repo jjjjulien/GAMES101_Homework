@@ -17,53 +17,58 @@
 
 using namespace std;
 
-namespace CGL {
+namespace CGL
+{
 
-struct AppConfig {
-  AppConfig() {
-    // Rope config variables
-    mass = 1;
-    ks = 100;
+  struct AppConfig
+  {
+    AppConfig()
+    {
+      // Rope config variables
+      mass = 1;
+      ks = 100;
 
-    // Environment variables
-    gravity = Vector2D(0, -1);
-    steps_per_frame = 64;
-  }
+      // Environment variables
+      gravity = Vector2D(0, -1);
+      steps_per_frame = 64;
+    }
 
-  float mass;
-  float ks;
+    float mass;            // 每个质点的质量
+    float ks;              // 弹簧的劲度系数（Hooke定律）
+    float steps_per_frame; // 每个渲染帧执行的物理模拟步数
+    Vector2D gravity;      // 2D重力向量（x=水平，y=竖直）
+  };
 
-  float steps_per_frame;
-  Vector2D gravity;
-};
+  class Application : public Renderer
+  {
+  public:
+    Application(AppConfig config);
+    ~Application();
 
-class Application : public Renderer {
-public:
-  Application(AppConfig config);
-  ~Application();
+    // 必须实现的CGL渲染器虚函数（核心接口）
+    void init();                     // 模拟+渲染的初始化（仅执行一次）
+    void render();                   // 每帧渲染回调（核心：物理模拟+图形绘制）
+    void resize(size_t w, size_t h); // 窗口大小变化时的回调
 
-  void init();
-  void render();
-  void resize(size_t w, size_t h);
+    std::string name();
+    std::string info();
 
-  std::string name();
-  std::string info();
+    // 交互式事件处理：键盘事件
+    void keyboard_event(int key, int event, unsigned char mods);
+    // void cursor_event(float x, float y); // 鼠标移动事件
+    // void scroll_event(float offset_x, float offset_y); // 滚轮事件
+    // void mouse_event(int key, int event, unsigned char mods); // 鼠标点击事件
 
-  void keyboard_event(int key, int event, unsigned char mods);
-  // void cursor_event(float x, float y);
-  // void scroll_event(float offset_x, float offset_y);
-  // void mouse_event(int key, int event, unsigned char mods);
+  private:
+    AppConfig config;
 
-private:
-  AppConfig config;
+    Rope *ropeEuler;
+    Rope *ropeVerlet;
 
-  Rope *ropeEuler;
-  Rope *ropeVerlet;
+    size_t screen_width;
+    size_t screen_height;
 
-  size_t screen_width;
-  size_t screen_height;
-
-}; // class Application
+  }; // class Application
 
 } // namespace CGL
 

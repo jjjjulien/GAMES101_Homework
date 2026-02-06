@@ -10,7 +10,8 @@ typedef uint32_t gid_t;
 using namespace std;
 using namespace CGL;
 
-void usage(const char *binaryName) {
+void usage(const char *binaryName)
+{
   printf("Usage: %s [options] <scenefile>\n", binaryName);
   printf("Program Options:\n");
   printf("  -m  <FLOAT>            Mass per node\n");
@@ -19,12 +20,18 @@ void usage(const char *binaryName) {
   printf("\n");
 }
 
-int main(int argc, char **argv) {
+int main(int argc, char **argv)
+{
   AppConfig config;
   int opt;
 
-  while ((opt = getopt(argc, argv, "s:l:t:m:e:h:f:r:c:a:p:")) != -1) {
-    switch (opt) {
+  // 循环解析命令行选项，直到无更多选项（getopt返回-1）
+  // optarg：指向当前选项后的参数值字符串（如-m 1.0，optarg就是"1.0"）
+  // optind：指向下一个未解析的参数的索引，用于处理多参数选项（如-g 0 -9.8需要两个参数）
+  while ((opt = getopt(argc, argv, "s:l:t:m:e:h:f:r:c:a:p:")) != -1)
+  {
+    switch (opt)
+    {
     case 'm':
       config.mass = atof(optarg);
       break;
